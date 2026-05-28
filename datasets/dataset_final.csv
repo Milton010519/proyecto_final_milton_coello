@@ -1,0 +1,501 @@
+venta_id,fecha,producto_id,cantidad,metodo_pago,nombre_producto,categoria,precio_unitario,total_venta,mes
+1,2026-01-01,P046,4,Pago móvil,Mermelada 250g,Bebidas,1.03,4.12,2026-01
+2,2026-01-01,P050,5,Pago móvil,Sal Paquete,Bebidas,3.68,18.400000000000002,2026-01
+3,2026-01-01,P043,3,Transferencia,Huevos 500g,Panadería,2.19,6.57,2026-01
+4,2026-01-01,P024,3,Pago móvil,Galletas Unidad,Panadería,7.98,23.94,2026-01
+5,2026-01-01,P027,5,Tarjeta,Chocolate Paquete,Abarrotes,3.39,16.95,2026-01
+6,2026-01-01,P053,8,Pago móvil,Queso fresco Caja,Lácteos,3.66,29.28,2026-01
+7,2026-01-03,P059,2,Transferencia,Azúcar Paquete,Granos,7.89,15.78,2026-01
+8,2026-01-03,P023,5,Efectivo,Fideos 2L,Limpieza,7.23,36.150000000000006,2026-01
+9,2026-01-03,P047,5,Tarjeta,Fideos 2L,Cuidado personal,2.11,10.549999999999999,2026-01
+10,2026-01-04,P012,4,Efectivo,Agua mineral Unidad,Panadería,5.78,23.12,2026-01
+11,2026-01-04,P041,2,Transferencia,Mostaza 1L,Enlatados,3.49,6.98,2026-01
+12,2026-01-04,P024,8,Pago móvil,Galletas Unidad,Panadería,7.98,63.84,2026-01
+13,2026-01-04,P015,5,Tarjeta,Huevos Unidad,Lácteos,3.28,16.4,2026-01
+14,2026-01-04,P019,10,Pago móvil,Mostaza 250g,Panadería,6.66,66.6,2026-01
+15,2026-01-05,P025,5,Transferencia,Atún en lata Caja,Abarrotes,6.17,30.85,2026-01
+16,2026-01-05,P004,2,Tarjeta,Leche 1L,Panadería,4.29,8.58,2026-01
+17,2026-01-05,P017,2,Tarjeta,Azúcar 1L,Lácteos,3.97,7.94,2026-01
+18,2026-01-05,P075,6,Tarjeta,Azúcar Caja,Enlatados,5.09,30.54,2026-01
+19,2026-01-06,P041,8,Pago móvil,Mostaza 1L,Enlatados,3.49,27.92,2026-01
+20,2026-01-06,P056,1,Tarjeta,Detergente 250g,Abarrotes,7.45,7.45,2026-01
+21,2026-01-06,P032,8,Efectivo,Mayonesa 2L,Lácteos,4.31,34.48,2026-01
+22,2026-01-06,P032,8,Pago móvil,Mayonesa 2L,Lácteos,4.31,34.48,2026-01
+23,2026-01-06,P029,7,Efectivo,Té 250g,Abarrotes,5.61,39.27,2026-01
+24,2026-01-06,P007,9,Transferencia,Azúcar Paquete,Bebidas,2.58,23.22,2026-01
+25,2026-01-07,P025,9,Transferencia,Atún en lata Caja,Abarrotes,6.17,55.53,2026-01
+26,2026-01-08,P075,9,Efectivo,Azúcar Caja,Enlatados,5.09,45.81,2026-01
+27,2026-01-08,P058,2,Transferencia,Jugo natural 1L,Limpieza,7.27,14.54,2026-01
+28,2026-01-08,P066,2,Tarjeta,Sal 1L,Limpieza,1.4,2.8,2026-01
+29,2026-01-08,P051,5,Tarjeta,Huevos 250g,Abarrotes,0.95,4.75,2026-01
+30,2026-01-08,P031,10,Efectivo,Mantequilla 1kg,Cuidado personal,0.52,5.2,2026-01
+31,2026-01-09,P019,1,Efectivo,Mostaza 250g,Panadería,6.66,6.66,2026-01
+32,2026-01-09,P071,4,Tarjeta,Mostaza 500g,Granos,3.94,15.76,2026-01
+33,2026-01-09,P068,9,Efectivo,Mantequilla Unidad,Enlatados,2.03,18.27,2026-01
+34,2026-01-09,P040,7,Pago móvil,Shampoo Paquete,Panadería,7.47,52.29,2026-01
+35,2026-01-09,P061,8,Transferencia,Mayonesa Caja,Lácteos,1.92,15.36,2026-01
+36,2026-01-09,P009,4,Pago móvil,Pan integral Unidad,Bebidas,5.03,20.12,2026-01
+37,2026-01-10,P051,1,Pago móvil,Huevos 250g,Abarrotes,0.95,0.95,2026-01
+38,2026-01-10,P052,6,Tarjeta,Mayonesa Unidad,Abarrotes,2.36,14.16,2026-01
+39,2026-01-10,P074,1,Tarjeta,Mermelada 500g,Panadería,3.27,3.27,2026-01
+40,2026-01-10,P008,3,Transferencia,Queso fresco Unidad,Abarrotes,1.2,3.5999999999999996,2026-01
+41,2026-01-10,P037,4,Transferencia,Mermelada 500g,Abarrotes,5.99,23.96,2026-01
+42,2026-01-11,P021,5,Pago móvil,Queso fresco Unidad,Panadería,5.42,27.1,2026-01
+43,2026-01-11,P055,3,Pago móvil,Leche Caja,Abarrotes,0.88,2.64,2026-01
+44,2026-01-11,P063,2,Tarjeta,Aceite 250g,Cuidado personal,4.27,8.54,2026-01
+45,2026-01-12,P007,2,Tarjeta,Azúcar Paquete,Bebidas,2.58,5.16,2026-01
+46,2026-01-12,P031,5,Tarjeta,Mantequilla 1kg,Cuidado personal,0.52,2.6,2026-01
+47,2026-01-12,P041,5,Transferencia,Mostaza 1L,Enlatados,3.49,17.450000000000003,2026-01
+48,2026-01-12,P029,8,Transferencia,Té 250g,Abarrotes,5.61,44.88,2026-01
+49,2026-01-12,P038,6,Pago móvil,Agua mineral 500g,Lácteos,1.46,8.76,2026-01
+50,2026-01-12,P055,5,Efectivo,Leche Caja,Abarrotes,0.88,4.4,2026-01
+51,2026-01-12,P051,1,Transferencia,Huevos 250g,Abarrotes,0.95,0.95,2026-01
+52,2026-01-13,P013,7,Transferencia,Aceite 1L,Enlatados,7.89,55.23,2026-01
+53,2026-01-13,P025,5,Tarjeta,Atún en lata Caja,Abarrotes,6.17,30.85,2026-01
+54,2026-01-13,P072,7,Transferencia,Jabón 500g,Abarrotes,4.53,31.71,2026-01
+55,2026-01-13,P048,9,Transferencia,Atún en lata Caja,Panadería,6.38,57.42,2026-01
+56,2026-01-13,P048,3,Efectivo,Atún en lata Caja,Panadería,6.38,19.14,2026-01
+57,2026-01-14,P039,10,Efectivo,Jugo natural 1kg,Enlatados,4.46,44.6,2026-01
+58,2026-01-15,P009,7,Pago móvil,Pan integral Unidad,Bebidas,5.03,35.21,2026-01
+59,2026-01-15,P037,4,Transferencia,Mermelada 500g,Abarrotes,5.99,23.96,2026-01
+60,2026-01-15,P047,5,Tarjeta,Fideos 2L,Cuidado personal,2.11,10.549999999999999,2026-01
+61,2026-01-15,P004,3,Efectivo,Leche 1L,Panadería,4.29,12.870000000000001,2026-01
+62,2026-01-15,P052,9,Efectivo,Mayonesa Unidad,Abarrotes,2.36,21.24,2026-01
+63,2026-01-16,P026,3,Tarjeta,Té 500g,Lácteos,5.21,15.629999999999999,2026-01
+64,2026-01-16,P007,4,Pago móvil,Azúcar Paquete,Bebidas,2.58,10.32,2026-01
+65,2026-01-16,P004,10,Tarjeta,Leche 1L,Panadería,4.29,42.9,2026-01
+66,2026-01-16,P060,5,Pago móvil,Yogur Caja,Enlatados,3.67,18.35,2026-01
+67,2026-01-16,P073,4,Efectivo,Cereal 2L,Lácteos,7.5,30.0,2026-01
+68,2026-01-16,P048,7,Pago móvil,Atún en lata Caja,Panadería,6.38,44.66,2026-01
+69,2026-01-16,P018,2,Pago móvil,Yogur 1L,Bebidas,6.82,13.64,2026-01
+70,2026-01-16,P059,2,Tarjeta,Azúcar Paquete,Granos,7.89,15.78,2026-01
+71,2026-01-16,P032,4,Efectivo,Mayonesa 2L,Lácteos,4.31,17.24,2026-01
+72,2026-01-17,P041,2,Pago móvil,Mostaza 1L,Enlatados,3.49,6.98,2026-01
+73,2026-01-17,P065,10,Transferencia,Leche 1kg,Abarrotes,4.96,49.6,2026-01
+74,2026-01-17,P061,9,Tarjeta,Mayonesa Caja,Lácteos,1.92,17.28,2026-01
+75,2026-01-17,P054,9,Efectivo,Yogur Caja,Panadería,7.06,63.54,2026-01
+76,2026-01-17,P070,5,Tarjeta,Atún en lata 2L,Cuidado personal,2.87,14.350000000000001,2026-01
+77,2026-01-17,P045,2,Tarjeta,Arroz 500g,Granos,2.22,4.44,2026-01
+78,2026-01-18,P055,3,Transferencia,Leche Caja,Abarrotes,0.88,2.64,2026-01
+79,2026-01-18,P020,4,Pago móvil,Chocolate Unidad,Limpieza,2.51,10.04,2026-01
+80,2026-01-18,P006,1,Transferencia,Jabón 2L,Granos,6.19,6.19,2026-01
+81,2026-01-18,P006,6,Transferencia,Jabón 2L,Granos,6.19,37.14,2026-01
+82,2026-01-18,P060,9,Transferencia,Yogur Caja,Enlatados,3.67,33.03,2026-01
+83,2026-01-19,P033,4,Tarjeta,Pan integral 2L,Panadería,1.65,6.6,2026-01
+84,2026-01-19,P029,7,Transferencia,Té 250g,Abarrotes,5.61,39.27,2026-01
+85,2026-01-19,P034,3,Tarjeta,Mostaza 1kg,Granos,4.99,14.97,2026-01
+86,2026-01-20,P073,5,Efectivo,Cereal 2L,Lácteos,7.5,37.5,2026-01
+87,2026-01-20,P025,5,Tarjeta,Atún en lata Caja,Abarrotes,6.17,30.85,2026-01
+88,2026-01-20,P048,3,Efectivo,Atún en lata Caja,Panadería,6.38,19.14,2026-01
+89,2026-01-21,P026,10,Tarjeta,Té 500g,Lácteos,5.21,52.1,2026-01
+90,2026-01-21,P057,9,Pago móvil,Té 1L,Lácteos,3.55,31.95,2026-01
+91,2026-01-22,P023,2,Pago móvil,Fideos 2L,Limpieza,7.23,14.46,2026-01
+92,2026-01-23,P071,2,Tarjeta,Mostaza 500g,Granos,3.94,7.88,2026-01
+93,2026-01-23,P057,2,Transferencia,Té 1L,Lácteos,3.55,7.1,2026-01
+94,2026-01-23,P067,5,Pago móvil,Mermelada 1L,Granos,5.15,25.75,2026-01
+95,2026-01-23,P026,3,Transferencia,Té 500g,Lácteos,5.21,15.629999999999999,2026-01
+96,2026-01-24,P007,5,Pago móvil,Azúcar Paquete,Bebidas,2.58,12.9,2026-01
+97,2026-01-24,P011,9,Transferencia,Cocoa Paquete,Abarrotes,4.64,41.76,2026-01
+98,2026-01-24,P064,8,Transferencia,Té 1kg,Granos,7.71,61.68,2026-01
+99,2026-01-24,P007,5,Pago móvil,Azúcar Paquete,Bebidas,2.58,12.9,2026-01
+100,2026-01-24,P022,8,Efectivo,Galletas Caja,Lácteos,2.49,19.92,2026-01
+101,2026-01-25,P054,7,Tarjeta,Yogur Caja,Panadería,7.06,49.419999999999995,2026-01
+102,2026-01-25,P025,9,Pago móvil,Atún en lata Caja,Abarrotes,6.17,55.53,2026-01
+103,2026-01-25,P028,8,Transferencia,Shampoo Caja,Enlatados,7.78,62.24,2026-01
+104,2026-01-26,P006,4,Efectivo,Jabón 2L,Granos,6.19,24.76,2026-01
+105,2026-01-26,P059,6,Transferencia,Azúcar Paquete,Granos,7.89,47.339999999999996,2026-01
+106,2026-01-27,P035,9,Tarjeta,Jugo natural 250g,Abarrotes,7.47,67.23,2026-01
+107,2026-01-27,P056,10,Transferencia,Detergente 250g,Abarrotes,7.45,74.5,2026-01
+108,2026-01-28,P046,5,Transferencia,Mermelada 250g,Bebidas,1.03,5.15,2026-01
+109,2026-01-28,P070,3,Pago móvil,Atún en lata 2L,Cuidado personal,2.87,8.61,2026-01
+110,2026-01-28,P044,8,Tarjeta,Harina 250g,Panadería,4.91,39.28,2026-01
+111,2026-01-28,P070,4,Transferencia,Atún en lata 2L,Cuidado personal,2.87,11.48,2026-01
+112,2026-01-28,P064,7,Pago móvil,Té 1kg,Granos,7.71,53.97,2026-01
+113,2026-01-29,P018,3,Efectivo,Yogur 1L,Bebidas,6.82,20.46,2026-01
+114,2026-01-29,P058,10,Transferencia,Jugo natural 1L,Limpieza,7.27,72.69999999999999,2026-01
+115,2026-01-29,P052,4,Transferencia,Mayonesa Unidad,Abarrotes,2.36,9.44,2026-01
+116,2026-01-29,P009,1,Efectivo,Pan integral Unidad,Bebidas,5.03,5.03,2026-01
+117,2026-01-30,P012,7,Efectivo,Agua mineral Unidad,Panadería,5.78,40.46,2026-01
+118,2026-01-30,P060,5,Pago móvil,Yogur Caja,Enlatados,3.67,18.35,2026-01
+119,2026-01-30,P065,10,Efectivo,Leche 1kg,Abarrotes,4.96,49.6,2026-01
+120,2026-01-31,P034,7,Tarjeta,Mostaza 1kg,Granos,4.99,34.93,2026-01
+121,2026-01-31,P017,8,Efectivo,Azúcar 1L,Lácteos,3.97,31.76,2026-01
+122,2026-02-01,P019,1,Efectivo,Mostaza 250g,Panadería,6.66,6.66,2026-02
+123,2026-02-01,P026,1,Tarjeta,Té 500g,Lácteos,5.21,5.21,2026-02
+124,2026-02-01,P017,10,Tarjeta,Azúcar 1L,Lácteos,3.97,39.7,2026-02
+125,2026-02-01,P016,9,Pago móvil,Queso fresco 2L,Abarrotes,5.07,45.63,2026-02
+126,2026-02-01,P061,7,Tarjeta,Mayonesa Caja,Lácteos,1.92,13.44,2026-02
+127,2026-02-01,P029,3,Efectivo,Té 250g,Abarrotes,5.61,16.830000000000002,2026-02
+128,2026-02-02,P002,8,Transferencia,Fideos 1L,Lácteos,6.02,48.16,2026-02
+129,2026-02-02,P030,2,Tarjeta,Detergente 2L,Bebidas,1.34,2.68,2026-02
+130,2026-02-02,P011,8,Efectivo,Cocoa Paquete,Abarrotes,4.64,37.12,2026-02
+131,2026-02-02,P028,3,Pago móvil,Shampoo Caja,Enlatados,7.78,23.34,2026-02
+132,2026-02-02,P062,5,Transferencia,Queso fresco 250g,Granos,6.11,30.55,2026-02
+133,2026-02-02,P020,6,Efectivo,Chocolate Unidad,Limpieza,2.51,15.059999999999999,2026-02
+134,2026-02-03,P068,10,Pago móvil,Mantequilla Unidad,Enlatados,2.03,20.299999999999997,2026-02
+135,2026-02-03,P011,3,Tarjeta,Cocoa Paquete,Abarrotes,4.64,13.919999999999998,2026-02
+136,2026-02-04,P065,9,Pago móvil,Leche 1kg,Abarrotes,4.96,44.64,2026-02
+137,2026-02-04,P037,10,Tarjeta,Mermelada 500g,Abarrotes,5.99,59.900000000000006,2026-02
+138,2026-02-04,P021,2,Pago móvil,Queso fresco Unidad,Panadería,5.42,10.84,2026-02
+139,2026-02-04,P040,6,Transferencia,Shampoo Paquete,Panadería,7.47,44.82,2026-02
+140,2026-02-04,P009,4,Transferencia,Pan integral Unidad,Bebidas,5.03,20.12,2026-02
+141,2026-02-05,P002,10,Efectivo,Fideos 1L,Lácteos,6.02,60.199999999999996,2026-02
+142,2026-02-05,P075,9,Transferencia,Azúcar Caja,Enlatados,5.09,45.81,2026-02
+143,2026-02-05,P009,5,Transferencia,Pan integral Unidad,Bebidas,5.03,25.150000000000002,2026-02
+144,2026-02-05,P036,9,Efectivo,Mermelada 2L,Panadería,0.93,8.370000000000001,2026-02
+145,2026-02-05,P005,6,Tarjeta,Arroz 1L,Limpieza,2.15,12.899999999999999,2026-02
+146,2026-02-05,P059,6,Tarjeta,Azúcar Paquete,Granos,7.89,47.339999999999996,2026-02
+147,2026-02-06,P061,3,Pago móvil,Mayonesa Caja,Lácteos,1.92,5.76,2026-02
+148,2026-02-06,P039,10,Pago móvil,Jugo natural 1kg,Enlatados,4.46,44.6,2026-02
+149,2026-02-06,P055,9,Pago móvil,Leche Caja,Abarrotes,0.88,7.92,2026-02
+150,2026-02-06,P066,10,Transferencia,Sal 1L,Limpieza,1.4,14.0,2026-02
+151,2026-02-07,P013,9,Efectivo,Aceite 1L,Enlatados,7.89,71.00999999999999,2026-02
+152,2026-02-07,P005,4,Transferencia,Arroz 1L,Limpieza,2.15,8.6,2026-02
+153,2026-02-09,P072,7,Transferencia,Jabón 500g,Abarrotes,4.53,31.71,2026-02
+154,2026-02-09,P073,10,Efectivo,Cereal 2L,Lácteos,7.5,75.0,2026-02
+155,2026-02-10,P063,9,Efectivo,Aceite 250g,Cuidado personal,4.27,38.42999999999999,2026-02
+156,2026-02-10,P016,9,Tarjeta,Queso fresco 2L,Abarrotes,5.07,45.63,2026-02
+157,2026-02-10,P040,9,Pago móvil,Shampoo Paquete,Panadería,7.47,67.23,2026-02
+158,2026-02-10,P033,6,Tarjeta,Pan integral 2L,Panadería,1.65,9.899999999999999,2026-02
+159,2026-02-11,P032,2,Transferencia,Mayonesa 2L,Lácteos,4.31,8.62,2026-02
+160,2026-02-11,P019,2,Tarjeta,Mostaza 250g,Panadería,6.66,13.32,2026-02
+161,2026-02-11,P008,5,Transferencia,Queso fresco Unidad,Abarrotes,1.2,6.0,2026-02
+162,2026-02-11,P014,2,Transferencia,Té 1L,Abarrotes,3.35,6.7,2026-02
+163,2026-02-11,P028,8,Transferencia,Shampoo Caja,Enlatados,7.78,62.24,2026-02
+164,2026-02-11,P016,1,Pago móvil,Queso fresco 2L,Abarrotes,5.07,5.07,2026-02
+165,2026-02-12,P041,9,Efectivo,Mostaza 1L,Enlatados,3.49,31.410000000000004,2026-02
+166,2026-02-12,P022,2,Efectivo,Galletas Caja,Lácteos,2.49,4.98,2026-02
+167,2026-02-13,P065,5,Efectivo,Leche 1kg,Abarrotes,4.96,24.8,2026-02
+168,2026-02-13,P049,5,Pago móvil,Chocolate Paquete,Panadería,1.21,6.05,2026-02
+169,2026-02-13,P003,10,Tarjeta,Sal 500g,Limpieza,0.74,7.4,2026-02
+170,2026-02-13,P036,3,Tarjeta,Mermelada 2L,Panadería,0.93,2.79,2026-02
+171,2026-02-14,P072,6,Efectivo,Jabón 500g,Abarrotes,4.53,27.18,2026-02
+172,2026-02-14,P058,1,Transferencia,Jugo natural 1L,Limpieza,7.27,7.27,2026-02
+173,2026-02-14,P043,9,Pago móvil,Huevos 500g,Panadería,2.19,19.71,2026-02
+174,2026-02-14,P056,2,Transferencia,Detergente 250g,Abarrotes,7.45,14.9,2026-02
+175,2026-02-14,P053,6,Transferencia,Queso fresco Caja,Lácteos,3.66,21.96,2026-02
+176,2026-02-14,P019,4,Efectivo,Mostaza 250g,Panadería,6.66,26.64,2026-02
+177,2026-02-15,P065,2,Transferencia,Leche 1kg,Abarrotes,4.96,9.92,2026-02
+178,2026-02-15,P031,10,Transferencia,Mantequilla 1kg,Cuidado personal,0.52,5.2,2026-02
+179,2026-02-16,P059,3,Pago móvil,Azúcar Paquete,Granos,7.89,23.669999999999998,2026-02
+180,2026-02-16,P056,2,Transferencia,Detergente 250g,Abarrotes,7.45,14.9,2026-02
+181,2026-02-16,P048,5,Pago móvil,Atún en lata Caja,Panadería,6.38,31.9,2026-02
+182,2026-02-16,P006,6,Tarjeta,Jabón 2L,Granos,6.19,37.14,2026-02
+183,2026-02-16,P029,3,Pago móvil,Té 250g,Abarrotes,5.61,16.830000000000002,2026-02
+184,2026-02-16,P023,5,Efectivo,Fideos 2L,Limpieza,7.23,36.150000000000006,2026-02
+185,2026-02-17,P037,3,Pago móvil,Mermelada 500g,Abarrotes,5.99,17.97,2026-02
+186,2026-02-17,P033,1,Transferencia,Pan integral 2L,Panadería,1.65,1.65,2026-02
+187,2026-02-17,P046,4,Transferencia,Mermelada 250g,Bebidas,1.03,4.12,2026-02
+188,2026-02-17,P040,6,Efectivo,Shampoo Paquete,Panadería,7.47,44.82,2026-02
+189,2026-02-17,P037,2,Efectivo,Mermelada 500g,Abarrotes,5.99,11.98,2026-02
+190,2026-02-17,P056,3,Tarjeta,Detergente 250g,Abarrotes,7.45,22.35,2026-02
+191,2026-02-18,P069,4,Transferencia,Salsa de tomate Unidad,Panadería,2.49,9.96,2026-02
+192,2026-02-18,P074,6,Transferencia,Mermelada 500g,Panadería,3.27,19.62,2026-02
+193,2026-02-18,P068,5,Pago móvil,Mantequilla Unidad,Enlatados,2.03,10.149999999999999,2026-02
+194,2026-02-18,P035,9,Tarjeta,Jugo natural 250g,Abarrotes,7.47,67.23,2026-02
+195,2026-02-18,P013,6,Transferencia,Aceite 1L,Enlatados,7.89,47.339999999999996,2026-02
+196,2026-02-19,P025,10,Tarjeta,Atún en lata Caja,Abarrotes,6.17,61.7,2026-02
+197,2026-02-19,P020,8,Efectivo,Chocolate Unidad,Limpieza,2.51,20.08,2026-02
+198,2026-02-19,P061,1,Pago móvil,Mayonesa Caja,Lácteos,1.92,1.92,2026-02
+199,2026-02-19,P049,10,Pago móvil,Chocolate Paquete,Panadería,1.21,12.1,2026-02
+200,2026-02-19,P011,6,Tarjeta,Cocoa Paquete,Abarrotes,4.64,27.839999999999996,2026-02
+201,2026-02-19,P075,1,Pago móvil,Azúcar Caja,Enlatados,5.09,5.09,2026-02
+202,2026-02-20,P065,6,Tarjeta,Leche 1kg,Abarrotes,4.96,29.759999999999998,2026-02
+203,2026-02-20,P026,2,Tarjeta,Té 500g,Lácteos,5.21,10.42,2026-02
+204,2026-02-20,P040,6,Tarjeta,Shampoo Paquete,Panadería,7.47,44.82,2026-02
+205,2026-02-21,P048,8,Pago móvil,Atún en lata Caja,Panadería,6.38,51.04,2026-02
+206,2026-02-21,P003,6,Tarjeta,Sal 500g,Limpieza,0.74,4.4399999999999995,2026-02
+207,2026-02-21,P038,9,Tarjeta,Agua mineral 500g,Lácteos,1.46,13.14,2026-02
+208,2026-02-22,P020,2,Pago móvil,Chocolate Unidad,Limpieza,2.51,5.02,2026-02
+209,2026-02-22,P044,10,Efectivo,Harina 250g,Panadería,4.91,49.1,2026-02
+210,2026-02-22,P047,4,Pago móvil,Fideos 2L,Cuidado personal,2.11,8.44,2026-02
+211,2026-02-22,P064,5,Pago móvil,Té 1kg,Granos,7.71,38.55,2026-02
+212,2026-02-23,P059,6,Tarjeta,Azúcar Paquete,Granos,7.89,47.339999999999996,2026-02
+213,2026-02-23,P053,6,Pago móvil,Queso fresco Caja,Lácteos,3.66,21.96,2026-02
+214,2026-02-23,P008,4,Pago móvil,Queso fresco Unidad,Abarrotes,1.2,4.8,2026-02
+215,2026-02-23,P035,4,Efectivo,Jugo natural 250g,Abarrotes,7.47,29.88,2026-02
+216,2026-02-24,P053,8,Efectivo,Queso fresco Caja,Lácteos,3.66,29.28,2026-02
+217,2026-02-24,P015,9,Tarjeta,Huevos Unidad,Lácteos,3.28,29.52,2026-02
+218,2026-02-25,P017,1,Transferencia,Azúcar 1L,Lácteos,3.97,3.97,2026-02
+219,2026-02-25,P014,4,Pago móvil,Té 1L,Abarrotes,3.35,13.4,2026-02
+220,2026-02-25,P021,8,Efectivo,Queso fresco Unidad,Panadería,5.42,43.36,2026-02
+221,2026-02-25,P066,2,Pago móvil,Sal 1L,Limpieza,1.4,2.8,2026-02
+222,2026-02-26,P055,8,Pago móvil,Leche Caja,Abarrotes,0.88,7.04,2026-02
+223,2026-02-26,P057,4,Transferencia,Té 1L,Lácteos,3.55,14.2,2026-02
+224,2026-02-26,P010,10,Tarjeta,Chocolate 250g,Cuidado personal,4.52,45.199999999999996,2026-02
+225,2026-02-26,P045,10,Transferencia,Arroz 500g,Granos,2.22,22.200000000000003,2026-02
+226,2026-02-26,P011,10,Efectivo,Cocoa Paquete,Abarrotes,4.64,46.4,2026-02
+227,2026-02-27,P057,5,Pago móvil,Té 1L,Lácteos,3.55,17.75,2026-02
+228,2026-02-27,P001,2,Efectivo,Papel higiénico 500g,Granos,6.06,12.12,2026-02
+229,2026-02-27,P065,4,Efectivo,Leche 1kg,Abarrotes,4.96,19.84,2026-02
+230,2026-02-27,P030,7,Transferencia,Detergente 2L,Bebidas,1.34,9.38,2026-02
+231,2026-02-28,P048,9,Pago móvil,Atún en lata Caja,Panadería,6.38,57.42,2026-02
+232,2026-02-28,P054,10,Tarjeta,Yogur Caja,Panadería,7.06,70.6,2026-02
+233,2026-02-28,P042,4,Tarjeta,Sal Unidad,Cuidado personal,7.25,29.0,2026-02
+234,2026-03-01,P032,2,Pago móvil,Mayonesa 2L,Lácteos,4.31,8.62,2026-03
+235,2026-03-01,P056,10,Transferencia,Detergente 250g,Abarrotes,7.45,74.5,2026-03
+236,2026-03-01,P037,7,Pago móvil,Mermelada 500g,Abarrotes,5.99,41.93,2026-03
+237,2026-03-01,P057,8,Tarjeta,Té 1L,Lácteos,3.55,28.4,2026-03
+238,2026-03-01,P058,1,Efectivo,Jugo natural 1L,Limpieza,7.27,7.27,2026-03
+239,2026-03-02,P004,10,Transferencia,Leche 1L,Panadería,4.29,42.9,2026-03
+240,2026-03-02,P032,8,Tarjeta,Mayonesa 2L,Lácteos,4.31,34.48,2026-03
+241,2026-03-02,P062,8,Transferencia,Queso fresco 250g,Granos,6.11,48.88,2026-03
+242,2026-03-03,P001,6,Transferencia,Papel higiénico 500g,Granos,6.06,36.36,2026-03
+243,2026-03-04,P029,5,Pago móvil,Té 250g,Abarrotes,5.61,28.05,2026-03
+244,2026-03-04,P004,7,Transferencia,Leche 1L,Panadería,4.29,30.03,2026-03
+245,2026-03-04,P062,4,Pago móvil,Queso fresco 250g,Granos,6.11,24.44,2026-03
+246,2026-03-04,P057,2,Efectivo,Té 1L,Lácteos,3.55,7.1,2026-03
+247,2026-03-05,P015,2,Tarjeta,Huevos Unidad,Lácteos,3.28,6.56,2026-03
+248,2026-03-05,P042,3,Pago móvil,Sal Unidad,Cuidado personal,7.25,21.75,2026-03
+249,2026-03-06,P040,7,Transferencia,Shampoo Paquete,Panadería,7.47,52.29,2026-03
+250,2026-03-06,P063,5,Efectivo,Aceite 250g,Cuidado personal,4.27,21.349999999999998,2026-03
+251,2026-03-06,P044,1,Pago móvil,Harina 250g,Panadería,4.91,4.91,2026-03
+252,2026-03-06,P056,2,Efectivo,Detergente 250g,Abarrotes,7.45,14.9,2026-03
+253,2026-03-06,P014,5,Tarjeta,Té 1L,Abarrotes,3.35,16.75,2026-03
+254,2026-03-07,P035,7,Pago móvil,Jugo natural 250g,Abarrotes,7.47,52.29,2026-03
+255,2026-03-07,P031,5,Pago móvil,Mantequilla 1kg,Cuidado personal,0.52,2.6,2026-03
+256,2026-03-07,P061,3,Efectivo,Mayonesa Caja,Lácteos,1.92,5.76,2026-03
+257,2026-03-08,P025,2,Tarjeta,Atún en lata Caja,Abarrotes,6.17,12.34,2026-03
+258,2026-03-09,P059,1,Tarjeta,Azúcar Paquete,Granos,7.89,7.89,2026-03
+259,2026-03-09,P053,10,Tarjeta,Queso fresco Caja,Lácteos,3.66,36.6,2026-03
+260,2026-03-09,P033,9,Efectivo,Pan integral 2L,Panadería,1.65,14.85,2026-03
+261,2026-03-09,P047,7,Transferencia,Fideos 2L,Cuidado personal,2.11,14.77,2026-03
+262,2026-03-09,P066,4,Transferencia,Sal 1L,Limpieza,1.4,5.6,2026-03
+263,2026-03-09,P065,5,Tarjeta,Leche 1kg,Abarrotes,4.96,24.8,2026-03
+264,2026-03-09,P053,7,Efectivo,Queso fresco Caja,Lácteos,3.66,25.62,2026-03
+265,2026-03-09,P067,10,Tarjeta,Mermelada 1L,Granos,5.15,51.5,2026-03
+266,2026-03-10,P032,3,Pago móvil,Mayonesa 2L,Lácteos,4.31,12.93,2026-03
+267,2026-03-10,P031,5,Pago móvil,Mantequilla 1kg,Cuidado personal,0.52,2.6,2026-03
+268,2026-03-10,P028,9,Transferencia,Shampoo Caja,Enlatados,7.78,70.02,2026-03
+269,2026-03-10,P016,7,Efectivo,Queso fresco 2L,Abarrotes,5.07,35.49,2026-03
+270,2026-03-10,P055,6,Efectivo,Leche Caja,Abarrotes,0.88,5.28,2026-03
+271,2026-03-10,P016,8,Transferencia,Queso fresco 2L,Abarrotes,5.07,40.56,2026-03
+272,2026-03-12,P038,10,Transferencia,Agua mineral 500g,Lácteos,1.46,14.6,2026-03
+273,2026-03-12,P074,6,Pago móvil,Mermelada 500g,Panadería,3.27,19.62,2026-03
+274,2026-03-12,P001,5,Transferencia,Papel higiénico 500g,Granos,6.06,30.299999999999997,2026-03
+275,2026-03-12,P053,2,Tarjeta,Queso fresco Caja,Lácteos,3.66,7.32,2026-03
+276,2026-03-12,P068,6,Pago móvil,Mantequilla Unidad,Enlatados,2.03,12.18,2026-03
+277,2026-03-13,P026,9,Pago móvil,Té 500g,Lácteos,5.21,46.89,2026-03
+278,2026-03-13,P032,2,Pago móvil,Mayonesa 2L,Lácteos,4.31,8.62,2026-03
+279,2026-03-13,P002,2,Efectivo,Fideos 1L,Lácteos,6.02,12.04,2026-03
+280,2026-03-14,P005,10,Tarjeta,Arroz 1L,Limpieza,2.15,21.5,2026-03
+281,2026-03-14,P028,8,Transferencia,Shampoo Caja,Enlatados,7.78,62.24,2026-03
+282,2026-03-14,P049,6,Efectivo,Chocolate Paquete,Panadería,1.21,7.26,2026-03
+283,2026-03-15,P055,10,Pago móvil,Leche Caja,Abarrotes,0.88,8.8,2026-03
+284,2026-03-15,P025,2,Efectivo,Atún en lata Caja,Abarrotes,6.17,12.34,2026-03
+285,2026-03-15,P065,4,Tarjeta,Leche 1kg,Abarrotes,4.96,19.84,2026-03
+286,2026-03-15,P050,4,Pago móvil,Sal Paquete,Bebidas,3.68,14.72,2026-03
+287,2026-03-16,P019,6,Transferencia,Mostaza 250g,Panadería,6.66,39.96,2026-03
+288,2026-03-16,P062,9,Tarjeta,Queso fresco 250g,Granos,6.11,54.99,2026-03
+289,2026-03-16,P071,1,Pago móvil,Mostaza 500g,Granos,3.94,3.94,2026-03
+290,2026-03-16,P034,1,Efectivo,Mostaza 1kg,Granos,4.99,4.99,2026-03
+291,2026-03-16,P004,5,Pago móvil,Leche 1L,Panadería,4.29,21.45,2026-03
+292,2026-03-17,P020,7,Efectivo,Chocolate Unidad,Limpieza,2.51,17.57,2026-03
+293,2026-03-17,P052,9,Efectivo,Mayonesa Unidad,Abarrotes,2.36,21.24,2026-03
+294,2026-03-17,P029,1,Efectivo,Té 250g,Abarrotes,5.61,5.61,2026-03
+295,2026-03-17,P072,9,Transferencia,Jabón 500g,Abarrotes,4.53,40.77,2026-03
+296,2026-03-18,P056,6,Transferencia,Detergente 250g,Abarrotes,7.45,44.7,2026-03
+297,2026-03-18,P040,6,Efectivo,Shampoo Paquete,Panadería,7.47,44.82,2026-03
+298,2026-03-18,P073,5,Pago móvil,Cereal 2L,Lácteos,7.5,37.5,2026-03
+299,2026-03-18,P049,3,Tarjeta,Chocolate Paquete,Panadería,1.21,3.63,2026-03
+300,2026-03-18,P042,8,Efectivo,Sal Unidad,Cuidado personal,7.25,58.0,2026-03
+301,2026-03-19,P029,9,Pago móvil,Té 250g,Abarrotes,5.61,50.49,2026-03
+302,2026-03-19,P061,9,Tarjeta,Mayonesa Caja,Lácteos,1.92,17.28,2026-03
+303,2026-03-19,P034,1,Pago móvil,Mostaza 1kg,Granos,4.99,4.99,2026-03
+304,2026-03-19,P024,9,Transferencia,Galletas Unidad,Panadería,7.98,71.82000000000001,2026-03
+305,2026-03-19,P046,4,Tarjeta,Mermelada 250g,Bebidas,1.03,4.12,2026-03
+306,2026-03-19,P055,3,Pago móvil,Leche Caja,Abarrotes,0.88,2.64,2026-03
+307,2026-03-19,P035,1,Tarjeta,Jugo natural 250g,Abarrotes,7.47,7.47,2026-03
+308,2026-03-19,P020,2,Tarjeta,Chocolate Unidad,Limpieza,2.51,5.02,2026-03
+309,2026-03-20,P073,5,Pago móvil,Cereal 2L,Lácteos,7.5,37.5,2026-03
+310,2026-03-20,P013,4,Tarjeta,Aceite 1L,Enlatados,7.89,31.56,2026-03
+311,2026-03-20,P056,5,Efectivo,Detergente 250g,Abarrotes,7.45,37.25,2026-03
+312,2026-03-20,P037,8,Tarjeta,Mermelada 500g,Abarrotes,5.99,47.92,2026-03
+313,2026-03-20,P037,8,Tarjeta,Mermelada 500g,Abarrotes,5.99,47.92,2026-03
+314,2026-03-20,P065,7,Pago móvil,Leche 1kg,Abarrotes,4.96,34.72,2026-03
+315,2026-03-21,P073,2,Efectivo,Cereal 2L,Lácteos,7.5,15.0,2026-03
+316,2026-03-21,P031,8,Tarjeta,Mantequilla 1kg,Cuidado personal,0.52,4.16,2026-03
+317,2026-03-21,P064,8,Efectivo,Té 1kg,Granos,7.71,61.68,2026-03
+318,2026-03-21,P011,7,Transferencia,Cocoa Paquete,Abarrotes,4.64,32.48,2026-03
+319,2026-03-21,P033,3,Efectivo,Pan integral 2L,Panadería,1.65,4.949999999999999,2026-03
+320,2026-03-21,P009,4,Transferencia,Pan integral Unidad,Bebidas,5.03,20.12,2026-03
+321,2026-03-21,P041,2,Transferencia,Mostaza 1L,Enlatados,3.49,6.98,2026-03
+322,2026-03-22,P066,10,Tarjeta,Sal 1L,Limpieza,1.4,14.0,2026-03
+323,2026-03-22,P024,3,Efectivo,Galletas Unidad,Panadería,7.98,23.94,2026-03
+324,2026-03-22,P021,7,Efectivo,Queso fresco Unidad,Panadería,5.42,37.94,2026-03
+325,2026-03-22,P031,5,Pago móvil,Mantequilla 1kg,Cuidado personal,0.52,2.6,2026-03
+326,2026-03-23,P059,2,Efectivo,Azúcar Paquete,Granos,7.89,15.78,2026-03
+327,2026-03-23,P015,1,Transferencia,Huevos Unidad,Lácteos,3.28,3.28,2026-03
+328,2026-03-23,P063,2,Pago móvil,Aceite 250g,Cuidado personal,4.27,8.54,2026-03
+329,2026-03-23,P055,5,Pago móvil,Leche Caja,Abarrotes,0.88,4.4,2026-03
+330,2026-03-24,P055,9,Transferencia,Leche Caja,Abarrotes,0.88,7.92,2026-03
+331,2026-03-24,P003,1,Transferencia,Sal 500g,Limpieza,0.74,0.74,2026-03
+332,2026-03-24,P004,1,Pago móvil,Leche 1L,Panadería,4.29,4.29,2026-03
+333,2026-03-24,P020,5,Tarjeta,Chocolate Unidad,Limpieza,2.51,12.549999999999999,2026-03
+334,2026-03-24,P020,8,Transferencia,Chocolate Unidad,Limpieza,2.51,20.08,2026-03
+335,2026-03-24,P066,7,Transferencia,Sal 1L,Limpieza,1.4,9.799999999999999,2026-03
+336,2026-03-25,P051,3,Efectivo,Huevos 250g,Abarrotes,0.95,2.8499999999999996,2026-03
+337,2026-03-25,P070,1,Efectivo,Atún en lata 2L,Cuidado personal,2.87,2.87,2026-03
+338,2026-03-25,P011,6,Pago móvil,Cocoa Paquete,Abarrotes,4.64,27.839999999999996,2026-03
+339,2026-03-25,P036,4,Efectivo,Mermelada 2L,Panadería,0.93,3.72,2026-03
+340,2026-03-26,P044,10,Tarjeta,Harina 250g,Panadería,4.91,49.1,2026-03
+341,2026-03-26,P075,6,Pago móvil,Azúcar Caja,Enlatados,5.09,30.54,2026-03
+342,2026-03-26,P070,8,Pago móvil,Atún en lata 2L,Cuidado personal,2.87,22.96,2026-03
+343,2026-03-26,P062,4,Efectivo,Queso fresco 250g,Granos,6.11,24.44,2026-03
+344,2026-03-26,P038,5,Pago móvil,Agua mineral 500g,Lácteos,1.46,7.3,2026-03
+345,2026-03-26,P030,5,Efectivo,Detergente 2L,Bebidas,1.34,6.7,2026-03
+346,2026-03-26,P025,7,Transferencia,Atún en lata Caja,Abarrotes,6.17,43.19,2026-03
+347,2026-03-27,P052,3,Pago móvil,Mayonesa Unidad,Abarrotes,2.36,7.08,2026-03
+348,2026-03-27,P014,3,Transferencia,Té 1L,Abarrotes,3.35,10.05,2026-03
+349,2026-03-27,P039,8,Transferencia,Jugo natural 1kg,Enlatados,4.46,35.68,2026-03
+350,2026-03-27,P071,5,Efectivo,Mostaza 500g,Granos,3.94,19.7,2026-03
+351,2026-03-27,P045,2,Transferencia,Arroz 500g,Granos,2.22,4.44,2026-03
+352,2026-03-27,P016,7,Transferencia,Queso fresco 2L,Abarrotes,5.07,35.49,2026-03
+353,2026-03-28,P058,6,Transferencia,Jugo natural 1L,Limpieza,7.27,43.62,2026-03
+354,2026-03-28,P070,2,Pago móvil,Atún en lata 2L,Cuidado personal,2.87,5.74,2026-03
+355,2026-03-28,P034,10,Pago móvil,Mostaza 1kg,Granos,4.99,49.900000000000006,2026-03
+356,2026-03-28,P070,3,Efectivo,Atún en lata 2L,Cuidado personal,2.87,8.61,2026-03
+357,2026-03-28,P063,9,Transferencia,Aceite 250g,Cuidado personal,4.27,38.42999999999999,2026-03
+358,2026-03-28,P013,1,Pago móvil,Aceite 1L,Enlatados,7.89,7.89,2026-03
+359,2026-03-29,P073,10,Transferencia,Cereal 2L,Lácteos,7.5,75.0,2026-03
+360,2026-03-29,P032,2,Transferencia,Mayonesa 2L,Lácteos,4.31,8.62,2026-03
+361,2026-03-29,P015,9,Transferencia,Huevos Unidad,Lácteos,3.28,29.52,2026-03
+362,2026-03-29,P030,5,Tarjeta,Detergente 2L,Bebidas,1.34,6.7,2026-03
+363,2026-03-29,P061,2,Efectivo,Mayonesa Caja,Lácteos,1.92,3.84,2026-03
+364,2026-03-29,P042,1,Tarjeta,Sal Unidad,Cuidado personal,7.25,7.25,2026-03
+365,2026-03-30,P020,4,Efectivo,Chocolate Unidad,Limpieza,2.51,10.04,2026-03
+366,2026-03-30,P061,8,Pago móvil,Mayonesa Caja,Lácteos,1.92,15.36,2026-03
+367,2026-03-30,P039,1,Efectivo,Jugo natural 1kg,Enlatados,4.46,4.46,2026-03
+368,2026-03-31,P017,8,Efectivo,Azúcar 1L,Lácteos,3.97,31.76,2026-03
+369,2026-03-31,P010,10,Tarjeta,Chocolate 250g,Cuidado personal,4.52,45.199999999999996,2026-03
+370,2026-03-31,P059,5,Transferencia,Azúcar Paquete,Granos,7.89,39.449999999999996,2026-03
+371,2026-03-31,P038,1,Pago móvil,Agua mineral 500g,Lácteos,1.46,1.46,2026-03
+372,2026-04-01,P069,3,Transferencia,Salsa de tomate Unidad,Panadería,2.49,7.470000000000001,2026-04
+373,2026-04-01,P037,8,Efectivo,Mermelada 500g,Abarrotes,5.99,47.92,2026-04
+374,2026-04-01,P054,5,Efectivo,Yogur Caja,Panadería,7.06,35.3,2026-04
+375,2026-04-01,P008,4,Efectivo,Queso fresco Unidad,Abarrotes,1.2,4.8,2026-04
+376,2026-04-01,P021,5,Efectivo,Queso fresco Unidad,Panadería,5.42,27.1,2026-04
+377,2026-04-02,P019,5,Pago móvil,Mostaza 250g,Panadería,6.66,33.3,2026-04
+378,2026-04-02,P044,4,Transferencia,Harina 250g,Panadería,4.91,19.64,2026-04
+379,2026-04-02,P050,8,Pago móvil,Sal Paquete,Bebidas,3.68,29.44,2026-04
+380,2026-04-02,P067,2,Transferencia,Mermelada 1L,Granos,5.15,10.3,2026-04
+381,2026-04-02,P059,1,Transferencia,Azúcar Paquete,Granos,7.89,7.89,2026-04
+382,2026-04-02,P011,9,Tarjeta,Cocoa Paquete,Abarrotes,4.64,41.76,2026-04
+383,2026-04-03,P068,10,Transferencia,Mantequilla Unidad,Enlatados,2.03,20.299999999999997,2026-04
+384,2026-04-03,P034,9,Tarjeta,Mostaza 1kg,Granos,4.99,44.910000000000004,2026-04
+385,2026-04-03,P053,8,Tarjeta,Queso fresco Caja,Lácteos,3.66,29.28,2026-04
+386,2026-04-04,P055,2,Pago móvil,Leche Caja,Abarrotes,0.88,1.76,2026-04
+387,2026-04-04,P013,6,Pago móvil,Aceite 1L,Enlatados,7.89,47.339999999999996,2026-04
+388,2026-04-04,P044,2,Tarjeta,Harina 250g,Panadería,4.91,9.82,2026-04
+389,2026-04-04,P067,5,Pago móvil,Mermelada 1L,Granos,5.15,25.75,2026-04
+390,2026-04-04,P014,10,Transferencia,Té 1L,Abarrotes,3.35,33.5,2026-04
+391,2026-04-05,P043,7,Tarjeta,Huevos 500g,Panadería,2.19,15.33,2026-04
+392,2026-04-06,P061,8,Transferencia,Mayonesa Caja,Lácteos,1.92,15.36,2026-04
+393,2026-04-06,P071,6,Transferencia,Mostaza 500g,Granos,3.94,23.64,2026-04
+394,2026-04-06,P068,4,Pago móvil,Mantequilla Unidad,Enlatados,2.03,8.12,2026-04
+395,2026-04-06,P075,7,Pago móvil,Azúcar Caja,Enlatados,5.09,35.629999999999995,2026-04
+396,2026-04-06,P070,1,Transferencia,Atún en lata 2L,Cuidado personal,2.87,2.87,2026-04
+397,2026-04-06,P009,8,Pago móvil,Pan integral Unidad,Bebidas,5.03,40.24,2026-04
+398,2026-04-06,P041,1,Efectivo,Mostaza 1L,Enlatados,3.49,3.49,2026-04
+399,2026-04-06,P056,3,Tarjeta,Detergente 250g,Abarrotes,7.45,22.35,2026-04
+400,2026-04-06,P072,9,Transferencia,Jabón 500g,Abarrotes,4.53,40.77,2026-04
+401,2026-04-06,P057,7,Transferencia,Té 1L,Lácteos,3.55,24.849999999999998,2026-04
+402,2026-04-07,P057,10,Pago móvil,Té 1L,Lácteos,3.55,35.5,2026-04
+403,2026-04-07,P007,2,Transferencia,Azúcar Paquete,Bebidas,2.58,5.16,2026-04
+404,2026-04-07,P050,7,Tarjeta,Sal Paquete,Bebidas,3.68,25.76,2026-04
+405,2026-04-07,P032,5,Pago móvil,Mayonesa 2L,Lácteos,4.31,21.549999999999997,2026-04
+406,2026-04-08,P036,10,Tarjeta,Mermelada 2L,Panadería,0.93,9.3,2026-04
+407,2026-04-08,P044,2,Efectivo,Harina 250g,Panadería,4.91,9.82,2026-04
+408,2026-04-08,P035,10,Efectivo,Jugo natural 250g,Abarrotes,7.47,74.7,2026-04
+409,2026-04-08,P023,8,Pago móvil,Fideos 2L,Limpieza,7.23,57.84,2026-04
+410,2026-04-08,P013,8,Tarjeta,Aceite 1L,Enlatados,7.89,63.12,2026-04
+411,2026-04-09,P064,8,Pago móvil,Té 1kg,Granos,7.71,61.68,2026-04
+412,2026-04-09,P048,3,Efectivo,Atún en lata Caja,Panadería,6.38,19.14,2026-04
+413,2026-04-09,P018,5,Transferencia,Yogur 1L,Bebidas,6.82,34.1,2026-04
+414,2026-04-09,P044,2,Transferencia,Harina 250g,Panadería,4.91,9.82,2026-04
+415,2026-04-10,P055,4,Tarjeta,Leche Caja,Abarrotes,0.88,3.52,2026-04
+416,2026-04-10,P072,7,Tarjeta,Jabón 500g,Abarrotes,4.53,31.71,2026-04
+417,2026-04-10,P047,6,Pago móvil,Fideos 2L,Cuidado personal,2.11,12.66,2026-04
+418,2026-04-10,P021,5,Efectivo,Queso fresco Unidad,Panadería,5.42,27.1,2026-04
+419,2026-04-10,P034,8,Tarjeta,Mostaza 1kg,Granos,4.99,39.92,2026-04
+420,2026-04-10,P047,9,Efectivo,Fideos 2L,Cuidado personal,2.11,18.99,2026-04
+421,2026-04-11,P009,6,Tarjeta,Pan integral Unidad,Bebidas,5.03,30.18,2026-04
+422,2026-04-11,P001,5,Tarjeta,Papel higiénico 500g,Granos,6.06,30.299999999999997,2026-04
+423,2026-04-11,P034,6,Pago móvil,Mostaza 1kg,Granos,4.99,29.94,2026-04
+424,2026-04-12,P047,9,Tarjeta,Fideos 2L,Cuidado personal,2.11,18.99,2026-04
+425,2026-04-12,P019,3,Efectivo,Mostaza 250g,Panadería,6.66,19.98,2026-04
+426,2026-04-12,P036,10,Efectivo,Mermelada 2L,Panadería,0.93,9.3,2026-04
+427,2026-04-12,P003,2,Transferencia,Sal 500g,Limpieza,0.74,1.48,2026-04
+428,2026-04-12,P073,1,Transferencia,Cereal 2L,Lácteos,7.5,7.5,2026-04
+429,2026-04-12,P043,2,Transferencia,Huevos 500g,Panadería,2.19,4.38,2026-04
+430,2026-04-12,P064,1,Transferencia,Té 1kg,Granos,7.71,7.71,2026-04
+431,2026-04-13,P067,8,Efectivo,Mermelada 1L,Granos,5.15,41.2,2026-04
+432,2026-04-13,P071,3,Efectivo,Mostaza 500g,Granos,3.94,11.82,2026-04
+433,2026-04-13,P015,8,Efectivo,Huevos Unidad,Lácteos,3.28,26.24,2026-04
+434,2026-04-13,P059,6,Efectivo,Azúcar Paquete,Granos,7.89,47.339999999999996,2026-04
+435,2026-04-14,P001,3,Pago móvil,Papel higiénico 500g,Granos,6.06,18.18,2026-04
+436,2026-04-14,P026,3,Efectivo,Té 500g,Lácteos,5.21,15.629999999999999,2026-04
+437,2026-04-14,P071,2,Efectivo,Mostaza 500g,Granos,3.94,7.88,2026-04
+438,2026-04-14,P055,9,Efectivo,Leche Caja,Abarrotes,0.88,7.92,2026-04
+439,2026-04-15,P070,8,Transferencia,Atún en lata 2L,Cuidado personal,2.87,22.96,2026-04
+440,2026-04-15,P023,8,Pago móvil,Fideos 2L,Limpieza,7.23,57.84,2026-04
+441,2026-04-15,P030,6,Tarjeta,Detergente 2L,Bebidas,1.34,8.040000000000001,2026-04
+442,2026-04-15,P017,9,Efectivo,Azúcar 1L,Lácteos,3.97,35.730000000000004,2026-04
+443,2026-04-15,P071,1,Pago móvil,Mostaza 500g,Granos,3.94,3.94,2026-04
+444,2026-04-16,P063,2,Pago móvil,Aceite 250g,Cuidado personal,4.27,8.54,2026-04
+445,2026-04-16,P005,6,Pago móvil,Arroz 1L,Limpieza,2.15,12.899999999999999,2026-04
+446,2026-04-16,P030,4,Efectivo,Detergente 2L,Bebidas,1.34,5.36,2026-04
+447,2026-04-16,P048,2,Tarjeta,Atún en lata Caja,Panadería,6.38,12.76,2026-04
+448,2026-04-16,P059,7,Pago móvil,Azúcar Paquete,Granos,7.89,55.23,2026-04
+449,2026-04-17,P071,8,Tarjeta,Mostaza 500g,Granos,3.94,31.52,2026-04
+450,2026-04-17,P070,5,Efectivo,Atún en lata 2L,Cuidado personal,2.87,14.350000000000001,2026-04
+451,2026-04-17,P011,2,Pago móvil,Cocoa Paquete,Abarrotes,4.64,9.28,2026-04
+452,2026-04-17,P063,10,Pago móvil,Aceite 250g,Cuidado personal,4.27,42.699999999999996,2026-04
+453,2026-04-17,P048,10,Tarjeta,Atún en lata Caja,Panadería,6.38,63.8,2026-04
+454,2026-04-18,P064,10,Efectivo,Té 1kg,Granos,7.71,77.1,2026-04
+455,2026-04-18,P015,8,Efectivo,Huevos Unidad,Lácteos,3.28,26.24,2026-04
+456,2026-04-19,P039,4,Pago móvil,Jugo natural 1kg,Enlatados,4.46,17.84,2026-04
+457,2026-04-19,P052,7,Efectivo,Mayonesa Unidad,Abarrotes,2.36,16.52,2026-04
+458,2026-04-20,P030,2,Pago móvil,Detergente 2L,Bebidas,1.34,2.68,2026-04
+459,2026-04-20,P062,2,Tarjeta,Queso fresco 250g,Granos,6.11,12.22,2026-04
+460,2026-04-20,P071,4,Pago móvil,Mostaza 500g,Granos,3.94,15.76,2026-04
+461,2026-04-21,P041,3,Pago móvil,Mostaza 1L,Enlatados,3.49,10.47,2026-04
+462,2026-04-21,P020,8,Pago móvil,Chocolate Unidad,Limpieza,2.51,20.08,2026-04
+463,2026-04-21,P009,5,Pago móvil,Pan integral Unidad,Bebidas,5.03,25.150000000000002,2026-04
+464,2026-04-21,P007,6,Transferencia,Azúcar Paquete,Bebidas,2.58,15.48,2026-04
+465,2026-04-22,P055,1,Transferencia,Leche Caja,Abarrotes,0.88,0.88,2026-04
+466,2026-04-22,P013,8,Efectivo,Aceite 1L,Enlatados,7.89,63.12,2026-04
+467,2026-04-22,P002,10,Transferencia,Fideos 1L,Lácteos,6.02,60.199999999999996,2026-04
+468,2026-04-22,P048,9,Efectivo,Atún en lata Caja,Panadería,6.38,57.42,2026-04
+469,2026-04-22,P005,8,Tarjeta,Arroz 1L,Limpieza,2.15,17.2,2026-04
+470,2026-04-22,P033,1,Pago móvil,Pan integral 2L,Panadería,1.65,1.65,2026-04
+471,2026-04-23,P018,5,Efectivo,Yogur 1L,Bebidas,6.82,34.1,2026-04
+472,2026-04-23,P058,4,Pago móvil,Jugo natural 1L,Limpieza,7.27,29.08,2026-04
+473,2026-04-23,P053,1,Tarjeta,Queso fresco Caja,Lácteos,3.66,3.66,2026-04
+474,2026-04-24,P020,9,Efectivo,Chocolate Unidad,Limpieza,2.51,22.589999999999996,2026-04
+475,2026-04-24,P069,3,Pago móvil,Salsa de tomate Unidad,Panadería,2.49,7.470000000000001,2026-04
+476,2026-04-24,P014,9,Tarjeta,Té 1L,Abarrotes,3.35,30.150000000000002,2026-04
+477,2026-04-24,P007,3,Tarjeta,Azúcar Paquete,Bebidas,2.58,7.74,2026-04
+478,2026-04-24,P056,6,Transferencia,Detergente 250g,Abarrotes,7.45,44.7,2026-04
+479,2026-04-25,P039,3,Tarjeta,Jugo natural 1kg,Enlatados,4.46,13.379999999999999,2026-04
+480,2026-04-26,P005,6,Efectivo,Arroz 1L,Limpieza,2.15,12.899999999999999,2026-04
+481,2026-04-26,P066,3,Pago móvil,Sal 1L,Limpieza,1.4,4.199999999999999,2026-04
+482,2026-04-26,P074,4,Transferencia,Mermelada 500g,Panadería,3.27,13.08,2026-04
+483,2026-04-26,P006,5,Pago móvil,Jabón 2L,Granos,6.19,30.950000000000003,2026-04
+484,2026-04-26,P025,6,Pago móvil,Atún en lata Caja,Abarrotes,6.17,37.019999999999996,2026-04
+485,2026-04-26,P008,3,Pago móvil,Queso fresco Unidad,Abarrotes,1.2,3.5999999999999996,2026-04
+486,2026-04-27,P051,10,Efectivo,Huevos 250g,Abarrotes,0.95,9.5,2026-04
+487,2026-04-27,P064,5,Tarjeta,Té 1kg,Granos,7.71,38.55,2026-04
+488,2026-04-27,P072,2,Transferencia,Jabón 500g,Abarrotes,4.53,9.06,2026-04
+489,2026-04-27,P074,4,Transferencia,Mermelada 500g,Panadería,3.27,13.08,2026-04
+490,2026-04-27,P039,7,Efectivo,Jugo natural 1kg,Enlatados,4.46,31.22,2026-04
+491,2026-04-28,P036,3,Pago móvil,Mermelada 2L,Panadería,0.93,2.79,2026-04
+492,2026-04-28,P017,10,Efectivo,Azúcar 1L,Lácteos,3.97,39.7,2026-04
+493,2026-04-28,P029,2,Pago móvil,Té 250g,Abarrotes,5.61,11.22,2026-04
+494,2026-04-29,P037,8,Pago móvil,Mermelada 500g,Abarrotes,5.99,47.92,2026-04
+495,2026-04-29,P031,3,Tarjeta,Mantequilla 1kg,Cuidado personal,0.52,1.56,2026-04
+496,2026-04-29,P010,1,Pago móvil,Chocolate 250g,Cuidado personal,4.52,4.52,2026-04
+497,2026-04-29,P031,3,Pago móvil,Mantequilla 1kg,Cuidado personal,0.52,1.56,2026-04
+498,2026-04-29,P067,5,Efectivo,Mermelada 1L,Granos,5.15,25.75,2026-04
+499,2026-04-30,P034,4,Transferencia,Mostaza 1kg,Granos,4.99,19.96,2026-04
+500,2026-04-30,P004,7,Efectivo,Leche 1L,Panadería,4.29,30.03,2026-04
